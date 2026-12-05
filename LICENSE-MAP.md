@@ -27,6 +27,20 @@ commit pins were checked against that same public repository's draft CI.
 public WEXP repository, retaining its BSD license. The release adapter,
 offline refusal tests and revision-specific workflow are repository tooling.
 
+## Tooling scope review (2026-12-05)
+
+The revision-01 workflow and submission configuration exist in the reviewed tree but the explicit tooling list names only their revision-00 counterparts.
+
+- `.github/workflows/ietf-submit-coverage-01.yml`
+- `publication/submission/coverage-01.json`
+
+This observation does not determine that these files lack applicable terms, and
+it does not extend the existing BSD-3-Clause grant to them. Preserve any
+existing source notices and terms. Review provenance and the applicable
+permission for each path before adding it to the explicit grant list. The
+review does not alter the licence of the specification, historical records,
+or third-party material.
+
 The lock file records the selected idnits 3.3.0 registry package and transitive
 dependency integrities. Dependency records and package installation do not
 relicense third-party software. Python/Node packages and GitHub Actions retain
