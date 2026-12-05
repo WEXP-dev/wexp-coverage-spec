@@ -15,6 +15,8 @@ in [LICENSE-CODE](LICENSE-CODE):
 - `.github/workflows/draft-ci.yml`
 - `.github/workflows/ietf-submit-coverage-00.yml`
 - `publication/submission/coverage-00.json`
+- `.github/workflows/ietf-submit-coverage-01.yml`
+- `publication/submission/coverage-01.json`
 - `tools/requirements-build.txt`
 - `tools/node/package.json`
 - root-project metadata in `tools/node/package-lock.json`
@@ -26,6 +28,16 @@ commit pins were checked against that same public repository's draft CI.
 `scripts/datatracker_submit.py` is copied without changes from that pinned
 public WEXP repository, retaining its BSD license. The release adapter,
 offline refusal tests and revision-specific workflow are repository tooling.
+
+## Revision-specific tooling scope
+
+The two additional revision-01 entries above preserve the terms and notices
+of the listed revision-00 tooling and configuration. The explicit BSD-3-Clause
+scope for their original contributions was approved on 2026-12-05, to the
+extent the grantor holds or may license the relevant rights. This does not
+assert exclusive rights in factual metadata, or extend the tooling grant to
+the XML, manifest, submission authorization, publication records or third-party
+material. It changes no workflow behavior or submission authorization.
 
 The lock file records the selected idnits 3.3.0 registry package and transitive
 dependency integrities. Dependency records and package installation do not
